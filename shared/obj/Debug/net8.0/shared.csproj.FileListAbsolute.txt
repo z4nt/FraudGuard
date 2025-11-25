@@ -1,0 +1,11 @@
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\bin\Debug\net8.0\shared.deps.json
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\bin\Debug\net8.0\shared.dll
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\bin\Debug\net8.0\shared.pdb
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\shared.AssemblyInfoInputs.cache
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\shared.AssemblyInfo.cs
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\shared.csproj.CoreCompileInputs.cache
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\shared.dll
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\refint\shared.dll
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\shared.pdb
+C:\Users\Antoniel\Documents\Code\fraudguard\shared\obj\Debug\net8.0\ref\shared.dll
